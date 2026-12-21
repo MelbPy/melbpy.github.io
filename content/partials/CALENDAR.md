@@ -1,2 +1,3 @@
-- **Thu 12 Nov** &nbsp; FastAPI and Microservices &nbsp;
-- **Wed 16 Dec** &nbsp; Roguelikes and Time Series Data &nbsp; <b><a class="rsvp" href="https://www.meetup.com/melbourne-python-user-group/events/317365494/" target="_blank">RSVP</a></b>
+- **Thu 12 Nov** &nbsp; **[FastAPI](/fastapi-and-pydantic-in-20-mins1.html)** and Microservices &nbsp;
+- **Wed 16 Dec** &nbsp; Roguelikes and Time Series Data
+- **2027** &nbsp; 🔖 &nbsp; Follow us on <b><a href="https://www.meetup.com/melbourne-python-user-group/" target="_blank">Meetup</a></b> or <b><a href="https://www.linkedin.com/company/melbpy/posts/" target="_blank">LinkedIn</a></b>

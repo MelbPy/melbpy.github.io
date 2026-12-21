@@ -6,7 +6,7 @@ date: 2026-03-19
 tags: [talks, no-youtube, llm, privacy, local-first]
 ---
 
-(No video)
+(No video, but see the [project homepage](https://ifiecas.com/projects/contract-analyzer).)
 
 ## Ivy Fiecas, Consultant, SoftwareOne Australia
 

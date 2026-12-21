@@ -6,7 +6,7 @@ date: 2026-03-20
 tags: [talks, no-youtube, workshop, pyconau, speaking, community]
 ---
 
-(No video)
+(_No video this month_. However, this talk expanded upon Katie's earlier <a href="https://www.youtube.com/watch?v=YMcx35RGzYM" target="_blank">Present Like a Pro</a> talk from PyCon Australia.)
 
 ## Katie McLaughlin, Senior Developer Relations Engineer, Google Cloud
 

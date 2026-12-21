@@ -1,5 +1,62 @@
 <?xml version="1.0" encoding="utf-8"?>
-<feed xmlns="http://www.w3.org/2005/Atom"><title>The Melbourne Python Meetup</title><link href="/" rel="alternate"/><link href="/rss.xml" rel="self"/><id>/</id><updated>2026-11-12T00:00:00+11:00</updated><entry><title>FastAPI and Pydantic in 20 mins¹</title><link href="/fastapi-and-pydantic-in-20-mins1.html" rel="alternate"/><published>2026-11-12T00:00:00+11:00</published><updated>2026-11-12T00:00:00+11:00</updated><author><name>Nigel Chapman</name></author><id>tag:None,2026-11-12:/fastapi-and-pydantic-in-20-mins1.html</id><summary type="html">&lt;iframe src="https://www.youtube-nocookie.com/embed/XZNqHvmE80U?start=425"
+<feed xmlns="http://www.w3.org/2005/Atom"><title>The Melbourne Python Meetup</title><link href="/" rel="alternate"/><link href="/rss.xml" rel="self"/><id>/</id><updated>2026-12-09T00:00:00+11:00</updated><entry><title>Python in Melbourne</title><link href="/melbourne.html" rel="alternate"/><published>2026-12-09T00:00:00+11:00</published><updated>2026-12-09T00:00:00+11:00</updated><author><name>Nigel Chapman</name></author><id>tag:None,2026-12-09:/melbourne.html</id><summary type="html">&lt;p&gt;A little gazette of Python activity in Melbourne. &lt;a href="/contacts.html"&gt;Contact&lt;/a&gt; the organisers with anything we should add to this list.&lt;/p&gt;
+&lt;h2&gt;Community&lt;/h2&gt;
+&lt;p&gt;Some other organisations for Python developers in Melbourne. The &lt;em&gt;MPUG&lt;/em&gt;,
+&lt;em&gt;Melbourne Django&lt;/em&gt;, &lt;em&gt;DjangoGirls&lt;/em&gt;, &lt;em&gt;Python Charmers&lt;/em&gt;, and &lt;em&gt;PyLadies&lt;/em&gt; groups
+have been inactive for a few years.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://www.girlsprogramming.network/melbourne" target="_blank"&gt;Girls' Programming Network&lt;/a&gt; — uses Python …&lt;/li&gt;&lt;/ul&gt;</summary><content type="html">&lt;p&gt;A little gazette of Python activity in Melbourne. &lt;a href="/contacts.html"&gt;Contact&lt;/a&gt; the organisers with anything we should add to this list.&lt;/p&gt;
+&lt;h2&gt;Community&lt;/h2&gt;
+&lt;p&gt;Some other organisations for Python developers in Melbourne. The &lt;em&gt;MPUG&lt;/em&gt;,
+&lt;em&gt;Melbourne Django&lt;/em&gt;, &lt;em&gt;DjangoGirls&lt;/em&gt;, &lt;em&gt;Python Charmers&lt;/em&gt;, and &lt;em&gt;PyLadies&lt;/em&gt; groups
+have been inactive for a few years.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://www.girlsprogramming.network/melbourne" target="_blank"&gt;Girls' Programming Network&lt;/a&gt; — uses Python in senior classes&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://melb.dev" target="_blank"&gt;melb.dev&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://melbournemicropythonmeetup.github.io/" target="_blank"&gt;Melbourne MicroPython Meetup&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.meetup.com/linux-users-of-victoria" target="_blank"&gt;Linux Users of Victoria&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=" https://www.pythonaustralia.org/" target="_blank"&gt;Python Australia&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Organisations&lt;/h2&gt;
+&lt;p&gt;The following companies are notable Python employers in Melbourne:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Amazon Web Services&lt;/li&gt;
+&lt;li&gt;Bureau of Meteorology&lt;/li&gt;
+&lt;li&gt;Kraken&lt;/li&gt;
+&lt;li&gt;Kogan&lt;/li&gt;
+&lt;li&gt;MYOB&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;In addition to those listed above, people from the following organisations have featured at MelbPy.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Ackama&lt;/li&gt;
+&lt;li&gt;ANZ&lt;/li&gt;
+&lt;li&gt;BHP&lt;/li&gt;
+&lt;li&gt;Coles&lt;/li&gt;
+&lt;li&gt;Deakin University&lt;/li&gt;
+&lt;li&gt;Dulux Group&lt;/li&gt;
+&lt;li&gt;Google Cloud&lt;/li&gt;
+&lt;li&gt;GordonData&lt;/li&gt;
+&lt;li&gt;Judo Bank&lt;/li&gt;
+&lt;li&gt;KSUG.AI&lt;/li&gt;
+&lt;li&gt;NBN&lt;/li&gt;
+&lt;li&gt;Neo4j&lt;/li&gt;
+&lt;li&gt;Marqo&lt;/li&gt;
+&lt;li&gt;OneDigital&lt;/li&gt;
+&lt;li&gt;Orionx&lt;/li&gt;
+&lt;li&gt;PivotNine&lt;/li&gt;
+&lt;li&gt;Planet Innovation&lt;/li&gt;
+&lt;li&gt;Profound Information&lt;/li&gt;
+&lt;li&gt;PyCon Australia&lt;/li&gt;
+&lt;li&gt;Python Charmers&lt;/li&gt;
+&lt;li&gt;RMIT University&lt;/li&gt;
+&lt;li&gt;SEEK&lt;/li&gt;
+&lt;li&gt;SoftwareOne&lt;/li&gt;
+&lt;li&gt;Stile Education&lt;/li&gt;
+&lt;li&gt;Swinburne university&lt;/li&gt;
+&lt;li&gt;Thales&lt;/li&gt;
+&lt;li&gt;Thoughtworks&lt;/li&gt;
+&lt;li&gt;ZeroTwentyFifty&lt;/li&gt;
+&lt;/ul&gt;</content><category term="Meet-up"/><category term="melbourne"/><category term="community"/></entry><entry><title>FastAPI and Pydantic in 20 mins¹</title><link href="/fastapi-and-pydantic-in-20-mins1.html" rel="alternate"/><published>2026-11-12T00:00:00+11:00</published><updated>2026-11-12T00:00:00+11:00</updated><author><name>Nigel Chapman</name></author><id>tag:None,2026-11-12:/fastapi-and-pydantic-in-20-mins1.html</id><summary type="html">&lt;iframe src="https://www.youtube-nocookie.com/embed/XZNqHvmE80U?start=425"
         title="Talk recording" allowfullscreen&gt;&lt;/iframe&gt;
 
 &lt;h2&gt;Nigel Chapman, Senior Full-Stack Engineer, Enoch Interactive&lt;/h2&gt;
@@ -89,64 +146,7 @@ way to network.&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;&lt;a href="https://www.linkedin.com/in/abhijeet-kumar-23898499" target="_blank"&gt;Abhijeet Kumar&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;&lt;a href="https://www.linkedin.com/in/sanskriti-oza/" target="_blank"&gt;Sanskriti Oza&lt;/a&gt; – &lt;em&gt;Nikki&lt;/em&gt;&lt;/li&gt;
-&lt;/ul&gt;</content><category term="Meet-up"/></entry><entry><title>Python in Melbourne</title><link href="/melbourne.html" rel="alternate"/><published>2026-11-03T00:00:00+11:00</published><updated>2026-11-03T00:00:00+11:00</updated><author><name>Nigel Chapman</name></author><id>tag:None,2026-11-03:/melbourne.html</id><summary type="html">&lt;p&gt;A little gazette of Python activity in Melbourne. &lt;a href="/contacts.html"&gt;Contact&lt;/a&gt; the organisers with anything we should add to this list.&lt;/p&gt;
-&lt;h2&gt;Community&lt;/h2&gt;
-&lt;p&gt;Some other organisations for Python developers in Melbourne. The &lt;em&gt;Melbourne
-Django&lt;/em&gt; and &lt;em&gt;Python Charmers&lt;/em&gt; groups have been defunct for a few years.&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://djangogirls.org/en/melbourne/" target="_blank"&gt;DjangoGirls&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://melb.dev" target="_blank"&gt;melb.dev&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://melbournemicropythonmeetup.github.io/" target="_blank"&gt;Melbourne MicroPython Meetup&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href=" https://www.pythonaustralia.org/" target="_blank"&gt;Python Australia …&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</summary><content type="html">&lt;p&gt;A little gazette of Python activity in Melbourne. &lt;a href="/contacts.html"&gt;Contact&lt;/a&gt; the organisers with anything we should add to this list.&lt;/p&gt;
-&lt;h2&gt;Community&lt;/h2&gt;
-&lt;p&gt;Some other organisations for Python developers in Melbourne. The &lt;em&gt;Melbourne
-Django&lt;/em&gt; and &lt;em&gt;Python Charmers&lt;/em&gt; groups have been defunct for a few years.&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://djangogirls.org/en/melbourne/" target="_blank"&gt;DjangoGirls&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://melb.dev" target="_blank"&gt;melb.dev&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://melbournemicropythonmeetup.github.io/" target="_blank"&gt;Melbourne MicroPython Meetup&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href=" https://www.pythonaustralia.org/" target="_blank"&gt;Python Australia&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;Organisations&lt;/h2&gt;
-&lt;p&gt;The following companies are notable Python employers in Melbourne:&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;Amazon Web Services&lt;/li&gt;
-&lt;li&gt;Bureau of Meteorology&lt;/li&gt;
-&lt;li&gt;Kraken&lt;/li&gt;
-&lt;li&gt;Kogan&lt;/li&gt;
-&lt;li&gt;MYOB&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;In addition to those listed above, people from the following organisations have featured at MelbPy.&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;Ackama&lt;/li&gt;
-&lt;li&gt;ANZ&lt;/li&gt;
-&lt;li&gt;BHP&lt;/li&gt;
-&lt;li&gt;Coles&lt;/li&gt;
-&lt;li&gt;Deakin University&lt;/li&gt;
-&lt;li&gt;Dulux Group&lt;/li&gt;
-&lt;li&gt;Google Cloud&lt;/li&gt;
-&lt;li&gt;GordonData&lt;/li&gt;
-&lt;li&gt;Judo Bank&lt;/li&gt;
-&lt;li&gt;KSUG.AI&lt;/li&gt;
-&lt;li&gt;NBN&lt;/li&gt;
-&lt;li&gt;Neo4j&lt;/li&gt;
-&lt;li&gt;Marqo&lt;/li&gt;
-&lt;li&gt;OneDigital&lt;/li&gt;
-&lt;li&gt;Orionx&lt;/li&gt;
-&lt;li&gt;PivotNine&lt;/li&gt;
-&lt;li&gt;Planet Innovation&lt;/li&gt;
-&lt;li&gt;Profound Information&lt;/li&gt;
-&lt;li&gt;PyCon Australia&lt;/li&gt;
-&lt;li&gt;Python Charmers&lt;/li&gt;
-&lt;li&gt;RMIT University&lt;/li&gt;
-&lt;li&gt;SEEK&lt;/li&gt;
-&lt;li&gt;SoftwareOne&lt;/li&gt;
-&lt;li&gt;Stile Education&lt;/li&gt;
-&lt;li&gt;Swinburne university&lt;/li&gt;
-&lt;li&gt;Thales&lt;/li&gt;
-&lt;li&gt;Thoughtworks&lt;/li&gt;
-&lt;li&gt;ZeroTwentyFifty&lt;/li&gt;
-&lt;/ul&gt;</content><category term="Meet-up"/><category term="melbourne"/><category term="community"/></entry><entry><title>Meet our Sponsors</title><link href="/sponsors.html" rel="alternate"/><published>2026-11-03T00:00:00+11:00</published><updated>2026-11-03T00:00:00+11:00</updated><author><name>Nigel Chapman</name></author><id>tag:None,2026-11-03:/sponsors.html</id><summary type="html">&lt;p&gt;The Melbourne Python Meetup is supported by sponsors who provide venues,
+&lt;/ul&gt;</content><category term="Meet-up"/></entry><entry><title>Meet our Sponsors</title><link href="/sponsors.html" rel="alternate"/><published>2026-11-03T00:00:00+11:00</published><updated>2026-11-03T00:00:00+11:00</updated><author><name>Nigel Chapman</name></author><id>tag:None,2026-11-03:/sponsors.html</id><summary type="html">&lt;p&gt;The Melbourne Python Meetup is supported by sponsors who provide venues,
 food and drink, and more. Contact our &lt;a href="/contacts.html"&gt;organisers&lt;/a&gt; with any inquiries about
 sponsorship.&lt;/p&gt;
 &lt;h2&gt;&lt;a href="https://aws.amazon.com/local/australia" target="_blank"&gt;Amazon Web Services Australia&lt;/a&gt;&lt;/h2&gt;
@@ -183,19 +183,12 @@ sponsorship.&lt;/p&gt;
 
 &lt;h2&gt;Sahil Devkota, Full Stack Developer&lt;/h2&gt;
 &lt;p&gt;&lt;a href="https://www.linkedin.com/in/sahil-bahadur-devkota-b874a8306/"&gt;https://www.linkedin.com/in/sahil-bahadur-devkota-b874a8306/&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Sahil starts where a lot of us have: an AI app that kept hallucinating. He'll
-trace the path from plain RAG through fine-tuning experiments across different
-models, and explain why he landed back in the RAG world — just a …&lt;/p&gt;</summary><content type="html">&lt;iframe src="https://www.youtube-nocookie.com/embed/VZ0D29gXBk8"
+&lt;p&gt;Sahil will explore the difference between Agentic RAG and Fine-tuning, examining how different approach deals with the difficulties involved in developing trustworthy AI systems. He will take you through the transition from regular RAG to agentic retrieval systems as …&lt;/p&gt;</summary><content type="html">&lt;iframe src="https://www.youtube-nocookie.com/embed/VZ0D29gXBk8"
         title="Talk recording" allowfullscreen&gt;&lt;/iframe&gt;
 
 &lt;h2&gt;Sahil Devkota, Full Stack Developer&lt;/h2&gt;
 &lt;p&gt;&lt;a href="https://www.linkedin.com/in/sahil-bahadur-devkota-b874a8306/"&gt;https://www.linkedin.com/in/sahil-bahadur-devkota-b874a8306/&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Sahil starts where a lot of us have: an AI app that kept hallucinating. He'll
-trace the path from plain RAG through fine-tuning experiments across different
-models, and explain why he landed back in the RAG world — just a far more
-agentic version of it. Expect a walkthrough of the actual Jupyter notebook, the
-retrieval logic, the results, and a clear sense of when to reach for which
-approach.&lt;/p&gt;</content><category term="Data &amp; AI"/><category term="talks"/><category term="youtube"/><category term="intro"/><category term="rag"/></entry><entry><title>Turning Customer Complaints into Actionable Insights with AI &amp; NLP</title><link href="/turning-customer-complaints-into-actionable-insights-with-ai-nlp.html" rel="alternate"/><published>2026-08-27T00:00:00+10:00</published><updated>2026-08-27T00:00:00+10:00</updated><author><name>Kriti Yadav</name></author><id>tag:None,2026-08-27:/turning-customer-complaints-into-actionable-insights-with-ai-nlp.html</id><summary type="html">&lt;iframe src="https://www.youtube-nocookie.com/embed/VZ0D29gXBk8"
+&lt;p&gt;Sahil will explore the difference between Agentic RAG and Fine-tuning, examining how different approach deals with the difficulties involved in developing trustworthy AI systems. He will take you through the transition from regular RAG to agentic retrieval systems as well as experiments on fine-tuning various models. Using the step-by-step process of understanding the Jupyter notebook, the techniques used, implementation, and the results obtained, he will discuss the pros and cons of both methods and where and why Agentic RAG is better.&lt;/p&gt;</content><category term="Data &amp; AI"/><category term="talks"/><category term="youtube"/><category term="intro"/><category term="rag"/></entry><entry><title>Turning Customer Complaints into Actionable Insights with AI &amp; NLP</title><link href="/turning-customer-complaints-into-actionable-insights-with-ai-nlp.html" rel="alternate"/><published>2026-08-27T00:00:00+10:00</published><updated>2026-08-27T00:00:00+10:00</updated><author><name>Kriti Yadav</name></author><id>tag:None,2026-08-27:/turning-customer-complaints-into-actionable-insights-with-ai-nlp.html</id><summary type="html">&lt;iframe src="https://www.youtube-nocookie.com/embed/VZ0D29gXBk8"
         title="Talk recording" allowfullscreen&gt;&lt;/iframe&gt;
 
 &lt;h2&gt;Kriti Yadav, Researcher, RMIT; Data Science Intern, Telecommunications Industry Ombudsman&lt;/h2&gt;
@@ -273,25 +266,22 @@ at developers who regularly switch between the two languages.&lt;/p&gt;</content
 
 &lt;h2&gt;Geoff Matheson, Learning Specialist, Heathmont College; Digital Technologies Subject Matter Expert, Department of Education&lt;/h2&gt;
 &lt;p&gt;&lt;a href="https://www.linkedin.com/in/geoff-matheson-735a87287/"&gt;https://www.linkedin.com/in/geoff-matheson-735a87287/&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;In this session, Geoff will share his experience using Streamlit and GitHub Codespaces to teach Python to Year 10 and VCE Data Analytics Year 12 students, covering what made it work, the obstacles to watch out for, and how quick-reward tools can drive engagement in secondary education.&lt;/p&gt;</content><category term="Humanities"/><category term="talks"/><category term="youtube"/><category term="streamlit"/><category term="github"/><category term="education"/></entry><entry><title>Talk Writing Workshop with PyConAU</title><link href="/talk-writing-workshop-with-pyconau.html" rel="alternate"/><published>2026-03-20T00:00:00+11:00</published><updated>2026-03-20T00:00:00+11:00</updated><author><name>Katie McLaughlin</name></author><id>tag:None,2026-03-20:/talk-writing-workshop-with-pyconau.html</id><summary type="html">&lt;p&gt;(No video)&lt;/p&gt;
+&lt;p&gt;In this session, Geoff will share his experience using Streamlit and GitHub Codespaces to teach Python to Year 10 and VCE Data Analytics Year 12 students, covering what made it work, the obstacles to watch out for, and how quick-reward tools can drive engagement in secondary education.&lt;/p&gt;</content><category term="Humanities"/><category term="talks"/><category term="youtube"/><category term="streamlit"/><category term="github"/><category term="education"/></entry><entry><title>Talk Writing Workshop with PyConAU</title><link href="/talk-writing-workshop-with-pyconau.html" rel="alternate"/><published>2026-03-20T00:00:00+11:00</published><updated>2026-03-20T00:00:00+11:00</updated><author><name>Katie McLaughlin</name></author><id>tag:None,2026-03-20:/talk-writing-workshop-with-pyconau.html</id><summary type="html">&lt;p&gt;(&lt;em&gt;No video this month&lt;/em&gt;. However, this talk expanded upon Katie's earlier &lt;a href="https://www.youtube.com/watch?v=YMcx35RGzYM" target="_blank"&gt;Present Like a Pro&lt;/a&gt; talk from PyCon Australia.)&lt;/p&gt;
 &lt;h2&gt;Katie McLaughlin, Senior Developer Relations Engineer, Google Cloud&lt;/h2&gt;
 &lt;p&gt;&lt;a href="https://www.linkedin.com/in/glasnt/"&gt;https://www.linkedin.com/in/glasnt/&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Do you have a Python talk idea but you're not quite sure how to bring it to
-life? Perhaps you've built something cool, contributed something you're proud
-of, or you want to teach a …&lt;/p&gt;</summary><content type="html">&lt;p&gt;(No video)&lt;/p&gt;
+&lt;p&gt;Do you have a Python talk idea but you're not quite sure how to bring it to …&lt;/p&gt;</summary><content type="html">&lt;p&gt;(&lt;em&gt;No video this month&lt;/em&gt;. However, this talk expanded upon Katie's earlier &lt;a href="https://www.youtube.com/watch?v=YMcx35RGzYM" target="_blank"&gt;Present Like a Pro&lt;/a&gt; talk from PyCon Australia.)&lt;/p&gt;
 &lt;h2&gt;Katie McLaughlin, Senior Developer Relations Engineer, Google Cloud&lt;/h2&gt;
 &lt;p&gt;&lt;a href="https://www.linkedin.com/in/glasnt/"&gt;https://www.linkedin.com/in/glasnt/&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;Do you have a Python talk idea but you're not quite sure how to bring it to
 life? Perhaps you've built something cool, contributed something you're proud
 of, or you want to teach a topic you've been learning about! Giving a talk at
 MelbPy, or at PyCon AU 2026 is a great way to share your knowledge and tell
-your story! Bring your laptop.&lt;/p&gt;</content><category term="Meet-up"/><category term="talks"/><category term="no-youtube"/><category term="workshop"/><category term="pyconau"/><category term="speaking"/><category term="community"/></entry><entry><title>An AI-Powered Offline Contract Analyzer</title><link href="/an-ai-powered-offline-contract-analyzer.html" rel="alternate"/><published>2026-03-19T00:00:00+11:00</published><updated>2026-03-19T00:00:00+11:00</updated><author><name>Ivy Fiecas</name></author><id>tag:None,2026-03-19:/an-ai-powered-offline-contract-analyzer.html</id><summary type="html">&lt;p&gt;(No video)&lt;/p&gt;
+your story! Bring your laptop.&lt;/p&gt;</content><category term="Meet-up"/><category term="talks"/><category term="no-youtube"/><category term="workshop"/><category term="pyconau"/><category term="speaking"/><category term="community"/></entry><entry><title>An AI-Powered Offline Contract Analyzer</title><link href="/an-ai-powered-offline-contract-analyzer.html" rel="alternate"/><published>2026-03-19T00:00:00+11:00</published><updated>2026-03-19T00:00:00+11:00</updated><author><name>Ivy Fiecas</name></author><id>tag:None,2026-03-19:/an-ai-powered-offline-contract-analyzer.html</id><summary type="html">&lt;p&gt;(No video, but see the &lt;a href="https://ifiecas.com/projects/contract-analyzer"&gt;project homepage&lt;/a&gt;.)&lt;/p&gt;
 &lt;h2&gt;Ivy Fiecas, Consultant, SoftwareOne Australia&lt;/h2&gt;
 &lt;p&gt;&lt;a href="https://www.linkedin.com/in/ifiecas/"&gt;https://www.linkedin.com/in/ifiecas/&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;In this session, Ivy will present a Python-based proof-of-concept contract
 analyzer built with open-source tools that runs entirely offline, demonstrating
-how a local-first AI approach can help address privacy and security concerns,
-along with a short live …&lt;/p&gt;</summary><content type="html">&lt;p&gt;(No video)&lt;/p&gt;
+how a local-first AI approach can help address privacy and security concerns …&lt;/p&gt;</summary><content type="html">&lt;p&gt;(No video, but see the &lt;a href="https://ifiecas.com/projects/contract-analyzer"&gt;project homepage&lt;/a&gt;.)&lt;/p&gt;
 &lt;h2&gt;Ivy Fiecas, Consultant, SoftwareOne Australia&lt;/h2&gt;
 &lt;p&gt;&lt;a href="https://www.linkedin.com/in/ifiecas/"&gt;https://www.linkedin.com/in/ifiecas/&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;In this session, Ivy will present a Python-based proof-of-concept contract
@@ -310,7 +300,7 @@ along with a short live demo.&lt;/p&gt;</content><category term="Data &amp; AI"/
         title="Talk recording" allowfullscreen&gt;&lt;/iframe&gt;
 
 &lt;h2&gt;Gordon Chen, Managing Director, GordonData&lt;/h2&gt;
-&lt;p&gt;&lt;a href="https://www.linkedin.com/in/gordonjhchen/"&gt;https://www.linkedin.com/in/gordonjhchen/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://www.linkedin.com/in/gordondata/"&gt;https://www.linkedin.com/in/gordondata/&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;Tired of generic AI answers or high cloud costs? This talk dives deep into how
 we solved the enterprise knowledge challenge by building a secure, self-hosted
 RAG (Retrieval-Augmented Generation) system. It details the specific
@@ -318,7 +308,7 @@ open-source stack, from SharePoint ingestion …&lt;/p&gt;</summary><content typ
         title="Talk recording" allowfullscreen&gt;&lt;/iframe&gt;
 
 &lt;h2&gt;Gordon Chen, Managing Director, GordonData&lt;/h2&gt;
-&lt;p&gt;&lt;a href="https://www.linkedin.com/in/gordonjhchen/"&gt;https://www.linkedin.com/in/gordonjhchen/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://www.linkedin.com/in/gordondata/"&gt;https://www.linkedin.com/in/gordondata/&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;Tired of generic AI answers or high cloud costs? This talk dives deep into how
 we solved the enterprise knowledge challenge by building a secure, self-hosted
 RAG (Retrieval-Augmented Generation) system. It details the specific
