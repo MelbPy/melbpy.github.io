@@ -13,9 +13,4 @@ tags: [talks, youtube, intro, rag]
 
 <https://www.linkedin.com/in/sahil-bahadur-devkota-b874a8306/>
 
-Sahil starts where a lot of us have: an AI app that kept hallucinating. He'll
-trace the path from plain RAG through fine-tuning experiments across different
-models, and explain why he landed back in the RAG world — just a far more
-agentic version of it. Expect a walkthrough of the actual Jupyter notebook, the
-retrieval logic, the results, and a clear sense of when to reach for which
-approach.
+Sahil will explore the difference between Agentic RAG and Fine-tuning, examining how different approach deals with the difficulties involved in developing trustworthy AI systems. He will take you through the transition from regular RAG to agentic retrieval systems as well as experiments on fine-tuning various models. Using the step-by-step process of understanding the Jupyter notebook, the techniques used, implementation, and the results obtained, he will discuss the pros and cons of both methods and where and why Agentic RAG is better.

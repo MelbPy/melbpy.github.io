@@ -11,7 +11,7 @@ tags: [talks, youtube, rag, llm, faiss, deepseek, self-hosted]
 
 ## Gordon Chen, Managing Director, GordonData
 
-<https://www.linkedin.com/in/gordonjhchen/>
+<https://www.linkedin.com/in/gordondata/>
 
 Tired of generic AI answers or high cloud costs? This talk dives deep into how
 we solved the enterprise knowledge challenge by building a secure, self-hosted
