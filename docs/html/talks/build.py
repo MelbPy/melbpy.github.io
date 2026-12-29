@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """Inline assets/ into template.html to produce a self-contained index.html."""
+
 import base64
 import json
 import math
@@ -8,14 +9,18 @@ from pathlib import Path
 
 ROOT = Path(__file__).parent
 ASSETS = ROOT / "assets"
-# The mockup pairs the Meet-up green with a dark purple for the date and title.
-# Each logo's accent is derived from its badge colour by the same OKLCH relation.
-REFERENCE_LOGO, REFERENCE_ACCENT = "#73d216", "#5c3566"
+# Date/title accent: a strong dark tone (OKLCH lightness ACCENT_LIGHTNESS, the most
+# chroma sRGB allows there) of the logo colour CYCLE_STEP places further round the
+# cycle of logo colours ordered by hue.
+CYCLE_STEP = 2
+ACCENT_LIGHTNESS = 0.357
 
 
 def to_oklch(hex_colour):
-    r, g, b = (int(hex_colour[i:i + 2], 16) / 255 for i in (1, 3, 5))
-    r, g, b = (c / 12.92 if c <= 0.04045 else ((c + 0.055) / 1.055) ** 2.4 for c in (r, g, b))
+    r, g, b = (int(hex_colour[i : i + 2], 16) / 255 for i in (1, 3, 5))
+    r, g, b = (
+        c / 12.92 if c <= 0.04045 else ((c + 0.055) / 1.055) ** 2.4 for c in (r, g, b)
+    )
     l = (0.4122214708 * r + 0.5363325363 * g + 0.0514459929 * b) ** (1 / 3)
     m = (0.2119034982 * r + 0.6806995451 * g + 0.1073969566 * b) ** (1 / 3)
     s = (0.0883024619 * r + 0.2817188376 * g + 0.6299787005 * b) ** (1 / 3)
@@ -32,30 +37,44 @@ def from_oklch(L, C, h):
         l = (L + 0.3963377774 * a + 0.2158037573 * b) ** 3
         m = (L - 0.1055613458 * a - 0.0638541728 * b) ** 3
         s = (L - 0.0894841775 * a - 1.2914855480 * b) ** 3
-        rgb = (4.0767416621 * l - 3.3077115913 * m + 0.2309699292 * s,
-               -1.2684380046 * l + 2.6097574011 * m - 0.3413193965 * s,
-               -0.0041960863 * l - 0.7034186147 * m + 1.7076147010 * s)
+        rgb = (
+            4.0767416621 * l - 3.3077115913 * m + 0.2309699292 * s,
+            -1.2684380046 * l + 2.6097574011 * m - 0.3413193965 * s,
+            -0.0041960863 * l - 0.7034186147 * m + 1.7076147010 * s,
+        )
         if all(-1e-6 <= c <= 1 + 1e-6 for c in rgb):
             break
         C -= 0.001
-    rgb = (12.92 * c if c <= 0.0031308 else 1.055 * max(c, 0) ** (1 / 2.4) - 0.055 for c in rgb)
+    rgb = (
+        12.92 * c if c <= 0.0031308 else 1.055 * max(c, 0) ** (1 / 2.4) - 0.055
+        for c in rgb
+    )
     return "#" + "".join(f"{round(min(max(c, 0), 1) * 255):02x}" for c in rgb)
 
 
-def accent_for(logo_colour):
-    (L0, C0, h0), (L1, C1, h1) = to_oklch(REFERENCE_LOGO), to_oklch(REFERENCE_ACCENT)
-    L, C, h = to_oklch(logo_colour)
-    return from_oklch(L * L1 / L0, C * C1 / C0, (h + h1 - h0) % 360)
+def strong_dark(colour):
+    """Same hue as colour, at ACCENT_LIGHTNESS, with as much chroma as fits in sRGB."""
+    return from_oklch(ACCENT_LIGHTNESS, 1, to_oklch(colour)[2])
 
 
-LOGOS = ["meet-up", "data-ai", "developers", "humanities", "ops-cloud", "sci-eng", "web"]
+LOGOS = [
+    "meet-up",
+    "data-ai",
+    "developers",
+    "humanities",
+    "ops-cloud",
+    "sci-eng",
+    "web",
+]
 
 
 def svg_inner(text):
     """Return (viewBox, inner markup) of an SVG file, minus Inkscape metadata and ids."""
     view_box = re.search(r'<svg\b[^>]*\bviewBox="([^"]*)"', text).group(1)
     inner = re.search(r"<svg\b[^>]*>(.*)</svg>", text, re.S).group(1)
-    inner = re.sub(r"<sodipodi:namedview\b.*?(/>|</sodipodi:namedview>)", "", inner, flags=re.S)
+    inner = re.sub(
+        r"<sodipodi:namedview\b.*?(/>|</sodipodi:namedview>)", "", inner, flags=re.S
+    )
     inner = re.sub(r"<defs\b[^>]*/>|<defs\b[^>]*>\s*</defs>", "", inner)
     inner = re.sub(r'\s(id|inkscape:[\w-]+|sodipodi:[\w-]+)="[^"]*"', "", inner)
     inner = re.sub(r"\s+", " ", inner).replace("> <", "><").strip()
@@ -70,20 +89,36 @@ def logo(name):
     badge = re.search(r'<path\b[^>]*?\sd="([^"]*)"', inner)
     outline = re.match(r"[^zZ]*[zZ]", badge.group(1)).group(0)
     colour = re.search(r"fill:(#[0-9a-fA-F]{6})", badge.group(0)).group(1)
-    inner = inner[: badge.start()] + f'<path fill="#ffffff" d="{outline}"/>' + inner[badge.start():]
-    return {"viewBox": view_box, "markup": inner, "accent": accent_for(colour)}
+    inner = (
+        inner[: badge.start()]
+        + f'<path fill="#ffffff" d="{outline}"/>'
+        + inner[badge.start() :]
+    )
+    return {"viewBox": view_box, "markup": inner, "colour": colour}
+
+
+def logos():
+    result = {name: logo(name) for name in LOGOS}
+    colours = {name: entry.pop("colour") for name, entry in result.items()}
+    cycle = sorted(colours, key=lambda name: to_oklch(colours[name])[2])
+    for i, name in enumerate(cycle):
+        result[name]["accent"] = strong_dark(colours[cycle[(i + CYCLE_STEP) % len(cycle)]])
+    return result
 
 
 def font_face(weight, file):
     data = base64.b64encode((ASSETS / "fonts" / file).read_bytes()).decode()
-    return (f"@font-face{{font-family:'Lato';font-weight:{weight};"
-            f"src:url(data:font/woff2;base64,{data}) format('woff2');}}")
+    return (
+        f"@font-face{{font-family:'Lato';font-weight:{weight};"
+        f"src:url(data:font/woff2;base64,{data}) format('woff2');}}"
+    )
 
 
 assets = {
-    "LOGOS": {name: logo(name) for name in LOGOS},
+    "LOGOS": logos(),
     "BACKGROUND": svg_inner((ASSETS / "background.svg").read_text())[1],
-    "FONT_CSS": font_face(400, "Lato-Regular.woff2") + font_face(900, "Lato-Heavy.woff2"),
+    "FONT_CSS": font_face(400, "Lato-Regular.woff2")
+    + font_face(900, "Lato-Heavy.woff2"),
 }
 js = "\n".join(f"const {k} = {json.dumps(v)};" for k, v in assets.items())
 
